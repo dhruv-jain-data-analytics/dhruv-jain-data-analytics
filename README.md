@@ -6,14 +6,14 @@ Aspiring Data & Finance Analyst with a Commerce background.
 - SQL
 - Excel
 - Power BI
-- Financial Modeling
+- python
 - Data Cleaning
 - Data Visualization
 
 ## Currently Learning
 - Advanced SQL
-- Power BI Dashboarding
-- FP&A Concepts
+- python
+  
 
 ## Projects
 Check out my repositories below to see my work.
